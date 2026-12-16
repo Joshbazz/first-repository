@@ -123,6 +123,7 @@
         .pcard p { flex: 1; }
         .pcard-link { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; font-weight: 600; color: var(--accent-primary); text-decoration: none; }
         .pcard-link:hover { text-decoration: underline; }
+        .pcard-links { display: flex; flex-wrap: wrap; gap: 1.25rem; }
         .pcard-private { font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; }
         .projects-hero p a { color: var(--accent-primary); }
 
@@ -284,6 +285,24 @@
     </div>
 
     <div class="projects-page-grid">
+        <article class="project-card-large pcard" data-category="ai data" style="grid-column: 1 / -1;">
+            <div class="project-content">
+                <div class="project-meta">
+                    <span class="project-status in-progress">Active</span>
+                    <span class="project-category">Software Factories</span>
+                </div>
+                <h3>Open-Weight Software Factory</h3>
+                <p>A software factory where Claude Opus plans each ticket and gives the final verdict, and an open-weight model, Qwen, builds the parts in parallel on one rented GPU. A month of sessions measured it against an all-Claude factory on speed, cost and correctness: 30 of 47 rounds passed, and it only got cheaper once several tickets shared the card. The harness is open source, with two recorded rounds that replay on a laptop in about 30 seconds: one that failed and one that passed.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>vLLM</span><span>Qwen</span><span>Claude</span><span>Rented GPUs</span><span>Ports &amp; Adapters</span>
+                </div>
+                <div class="pcard-links">
+                    <a href="https://github.com/Joshbazz/open-weight-factory" target="_blank" rel="noopener" class="pcard-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View on GitHub</a>
+                    <a href="https://joshbazzano.substack.com/p/a-concurrent-open-weight-software" target="_blank" rel="noopener" class="pcard-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg> Read the write-up</a>
+                </div>
+            </div>
+        </article>
+
         <article class="project-card-large pcard" data-category="trading data" style="grid-column: 1 / -1;">
             <div class="project-content">
                 <div class="project-meta">
